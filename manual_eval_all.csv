@@ -1,0 +1,15 @@
+model_path,weight,hidden_size,use_moe,accuracy,completeness,logic,code_quality,total,notes
+logs\dpo\dpo_512.pth,dpo,512,False,6,8,6,0,20,部分回答可理解但存在事实错误与重复，代码输出混乱
+logs\dpo_trial_2\dpo_trial_2_512.pth,dpo_trial_2,512,False,0,0,0,0,0,输出主要为无意义字符/乱码，无法评价
+logs\grpo\grpo_512.pth,grpo,512,False,7,9,7,0,23,回答较长但有重复与轻微错误，代码无效
+logs\grpo_moren\grpo_moren_512.pth,grpo_moren,512,False,8,10,8,0,26,较为连贯但有重复，代码未给出可运行示例
+logs\grpo_v2\grpo_v2_512.pth,grpo_v2,512,False,9,12,8,0,29,回答总体合理，信息基本正确但较泛化
+logs\lora_medical\lora_medical_512.pth,lora_medical,512,False,0,0,0,0,0,输出为大量乱码/不可读文本
+logs\ppo\ppo_actor_512.pth,ppo_actor,512,False,8,10,7,0,25,回答可理解但简单，示例代码缺失或错误
+logs\ppo_moren\ppo_moren_512.pth,ppo_moren,512,False,9,11,8,0,28,回答清晰度较好，但代码部分仍然缺失或无效
+logs\ppo_v2\ppo_v2_512.pth,ppo_v2,512,False,10,12,9,0,31,回答较详尽、逻辑通顺，代码未提供或不完整
+logs\pretrain\pretrain_final_512.pth,pretrain_final,512,False,2,2,1,0,5,回答与提问脱节，多处无关或生成失败
+logs\reason\reason_model_512.pth,reason_model,512,False,12,14,10,0,36,带思考/答案结构，部分解释合理但有重复
+logs\reason_moren\reason_moren_512.pth,reason_moren,512,False,12,13,10,0,35,与reason类似，回答较为模板化，信息一般
+logs\sft\full_sft_final_512.pth,full_sft_final,512,False,11,13,9,0,33,常规SFT输出，回答较稳定但代码示例缺乏
+logs\sft_v2\sft_v2_512.pth,sft_v2,512,False,12,13,9,0,34,版本2在表达上稍好，内容准确度略高

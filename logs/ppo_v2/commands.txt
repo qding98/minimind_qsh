@@ -1,0 +1,15 @@
+nohup python trainer/train_ppo.py \
+    --save_dir "/root/autodl-tmp/out" \
+    --save_weight "ppo_v2" \
+    --data_path "./dataset/rlaif-mini.jsonl" \
+    --learning_rate "1e-6" \
+    --batch_size "32" \
+    --max_seq_len "512" \
+    --epochs "1" \
+    --accumulation_steps "2" \
+    --num_workers "12" \
+    --use_wandb \
+    --use_compile "0" \
+    --max_gen_len "512" \
+    --wandb_project "MiniMind-PPO" \
+    > logs\ppo_v2\ppo_v2.log 2>&1 &

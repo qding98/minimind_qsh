@@ -1,0 +1,14 @@
+nohup python trainer/train_ppo.py \
+    --save_dir "/root/autodl-tmp/out" \
+    --save_weight "ppo_actor" \
+    --data_path "/root/minimind/dataset/rlaif-mini.jsonl" \
+    --reward_model_path "/root/minimind/model/internlm2-1_8b-reward" \
+    --learning_rate "5e-7" \
+    --critic_learning_rate "5e-7" \
+    --batch_size "1" \
+    --accumulation_steps "4" \
+    --max_gen_len "512" \
+    --epochs "1" \
+    --reasoning "0" \
+    --use_wandb \
+    > logs\ppo\ppo.log 2>&1 &

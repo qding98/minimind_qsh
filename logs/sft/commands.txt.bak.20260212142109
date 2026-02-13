@@ -1,0 +1,2 @@
+/root/minimind/trainer/train_full_sft.py --save_dir /root/autodl-tmp/out --from_weight pretrain_final --data_path /root/minimind/dataset/sft_mini_512.jsonl --save_weight full_sft_final --batch_size 32 --epochs 5 --learning_rate 1e-5 --max_seq_len 512 --use_wandb
+

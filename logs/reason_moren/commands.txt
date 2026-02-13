@@ -1,0 +1,8 @@
+nohup python trainer/train_reason.py \
+    --save_dir "/root/autodl-tmp/out" \
+    --save_weight "reason_moren" \
+    --from_weight "dpo_trial_8" \
+    --data_path "./dataset/r1_mix_1024.jsonl" \
+    --use_wandb \
+    --wandb_project "MiniMind-Reasoning" \
+    > logs\reason_moren\reason_moren.log 2>&1 &

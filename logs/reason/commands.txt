@@ -1,0 +1,13 @@
+nohup python trainer/train_reason.py \
+    --save_dir "/root/autodl-tmp/out" \
+    --save_weight "reason_model" \
+    --data_path "/root/minimind/dataset/r1_mix_1024.jsonl" \
+    --from_weight "full_sft_final" \
+    --learning_rate "1e-6" \
+    --batch_size "2" \
+    --accumulation_steps "8" \
+    --max_seq_len "1024" \
+    --epochs "1" \
+    --use_wandb \
+    --wandb_project "MiniMind-Reasoning" \
+    > logs\reason\reason.log 2>&1 &

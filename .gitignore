@@ -1,0 +1,23 @@
+# 忽略模型权重
+*.pth
+*.bin
+*.pt
+*.safetensors
+
+# 忽略数据集
+dataset/
+data/
+*.jsonl
+
+# 忽略日志文件夹
+swanlog/
+wandb/
+runs/
+__pycache__/
+
+# 忽略自动生成的临时文件
+*.tmp
+.ipynb_checkpoints/
+
+# 如果你的 log 文件特别大（比如几百兆），建议也忽略，或者手动检查
+# *.log 

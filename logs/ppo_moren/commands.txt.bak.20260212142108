@@ -1,0 +1,1 @@
+trainer/train_ppo.py --save_dir /root/autodl-tmp/out --save_weight ppo_moren --data_path ./dataset/rlaif-mini.jsonl --use_wandb --wandb_project MiniMind-PPO

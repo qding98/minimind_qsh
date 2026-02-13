@@ -1,0 +1,1 @@
+trainer/train_grpo.py --save_dir /root/autodl-tmp/out --save_weight grpo --data_path /root/minimind/dataset/rlaif-mini.jsonl --reward_model_path /root/minimind/model/internlm2-1_8b-reward --learning_rate 5e-7 --num_generations 4 --batch_size 2 --epochs 1 --reasoning 0 --use_wandb

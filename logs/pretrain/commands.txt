@@ -1,0 +1,8 @@
+nohup python /root/minimind/trainer/train_pretrain.py \
+    --data_path "/root/minimind/dataset/pretrain_hq.jsonl" \
+    --save_dir "/root/autodl-tmp/out" \
+    --save_weight "pretrain_final" \
+    --epochs "1" \
+    --use_wandb \
+    --wandb_project "MiniMind-Pretrain" \
+    > logs\pretrain\pretrain.log 2>&1 &

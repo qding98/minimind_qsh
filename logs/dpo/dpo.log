@@ -1,0 +1,66 @@
+nohup: ignoring input
+/root/miniconda3/envs/minimind/lib/python3.10/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+swanlab: swanlab version 0.7.8 is available!  Upgrade: `pip install -U swanlab`
+swanlab: Tracking run with swanlab version 0.6.8
+swanlab: Run data will be saved locally in 
+/root/minimind/swanlog/run-20260207_200755-7cxyvzq82h7x16pzieufc
+swanlab: 👋 Hi qding666,welcome to swanlab!
+swanlab: Syncing run MiniMind-DPO-Epoch-1-BatchSize-4-LR-4e-08 to the cloud
+swanlab: 🏠 View project at https://swanlab.cn/@qding666/MiniMind-DPO
+swanlab: 🚀 View run at 
+https://swanlab.cn/@qding666/MiniMind-DPO/runs/7cxyvzq82h7x16pzieufc
+Model Params: 25.83M
+Trainable Params: 25.830M
+策略模型总参数量：25.830 M
+Model Params: 25.83M
+Trainable Params: 25.830M
+参考模型总参数量：25.830 M
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 16719 examples [00:00, 136552.92 examples/s]Generating train split: 17166 examples [00:00, 133206.70 examples/s]
+Epoch:[1/1](100/4292), loss: 0.6932, dpo_loss: 0.6932, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 6.000min
+Epoch:[1/1](200/4292), loss: 0.6916, dpo_loss: 0.6916, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 6.000min
+Epoch:[1/1](300/4292), loss: 0.6937, dpo_loss: 0.6937, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 6.000min
+Epoch:[1/1](400/4292), loss: 0.6906, dpo_loss: 0.6906, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 6.000min
+Epoch:[1/1](500/4292), loss: 0.6924, dpo_loss: 0.6924, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 6.000min
+Epoch:[1/1](600/4292), loss: 0.6904, dpo_loss: 0.6904, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 6.000min
+Epoch:[1/1](700/4292), loss: 0.6898, dpo_loss: 0.6898, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 5.000min
+Epoch:[1/1](800/4292), loss: 0.6927, dpo_loss: 0.6927, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 5.000min
+Epoch:[1/1](900/4292), loss: 0.6915, dpo_loss: 0.6915, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 5.000min
+Epoch:[1/1](1000/4292), loss: 0.6897, dpo_loss: 0.6897, aux_loss: 0.0000, learning_rate: 0.00000004, epoch_time: 5.000min
+Epoch:[1/1](1100/4292), loss: 0.6922, dpo_loss: 0.6922, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 5.000min
+Epoch:[1/1](1200/4292), loss: 0.6922, dpo_loss: 0.6922, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 5.000min
+Epoch:[1/1](1300/4292), loss: 0.6924, dpo_loss: 0.6924, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 5.000min
+Epoch:[1/1](1400/4292), loss: 0.6910, dpo_loss: 0.6910, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 4.000min
+Epoch:[1/1](1500/4292), loss: 0.6941, dpo_loss: 0.6941, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 4.000min
+Epoch:[1/1](1600/4292), loss: 0.6952, dpo_loss: 0.6952, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 4.000min
+Epoch:[1/1](1700/4292), loss: 0.6917, dpo_loss: 0.6917, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 4.000min
+Epoch:[1/1](1800/4292), loss: 0.6886, dpo_loss: 0.6886, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 4.000min
+Epoch:[1/1](1900/4292), loss: 0.6876, dpo_loss: 0.6876, aux_loss: 0.0000, learning_rate: 0.00000003, epoch_time: 4.000min
+Epoch:[1/1](2000/4292), loss: 0.6937, dpo_loss: 0.6937, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 4.000min
+Epoch:[1/1](2100/4292), loss: 0.6926, dpo_loss: 0.6926, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 3.000min
+Epoch:[1/1](2200/4292), loss: 0.6932, dpo_loss: 0.6932, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 3.000min
+Epoch:[1/1](2300/4292), loss: 0.6924, dpo_loss: 0.6924, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 3.000min
+Epoch:[1/1](2400/4292), loss: 0.6925, dpo_loss: 0.6925, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 3.000min
+Epoch:[1/1](2500/4292), loss: 0.6919, dpo_loss: 0.6919, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 3.000min
+Epoch:[1/1](2600/4292), loss: 0.6924, dpo_loss: 0.6924, aux_loss: 0.0000, learning_rate: 0.00000002, epoch_time: 3.000min
+Epoch:[1/1](2700/4292), loss: 0.6926, dpo_loss: 0.6926, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](2800/4292), loss: 0.6923, dpo_loss: 0.6923, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](2900/4292), loss: 0.6835, dpo_loss: 0.6835, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](3000/4292), loss: 0.7026, dpo_loss: 0.7026, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](3100/4292), loss: 0.6949, dpo_loss: 0.6949, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](3200/4292), loss: 0.6916, dpo_loss: 0.6916, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](3300/4292), loss: 0.6919, dpo_loss: 0.6919, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 2.000min
+Epoch:[1/1](3400/4292), loss: 0.6951, dpo_loss: 0.6951, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 1.000min
+Epoch:[1/1](3500/4292), loss: 0.6933, dpo_loss: 0.6933, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 1.000min
+Epoch:[1/1](3600/4292), loss: 0.6954, dpo_loss: 0.6954, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 1.000min
+Epoch:[1/1](3700/4292), loss: 0.6925, dpo_loss: 0.6925, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 1.000min
+Epoch:[1/1](3800/4292), loss: 0.6910, dpo_loss: 0.6910, aux_loss: 0.0000, learning_rate: 0.00000001, epoch_time: 1.000min
+Epoch:[1/1](3900/4292), loss: 0.6913, dpo_loss: 0.6913, aux_loss: 0.0000, learning_rate: 0.00000000, epoch_time: 1.000min
+Epoch:[1/1](4000/4292), loss: 0.6924, dpo_loss: 0.6924, aux_loss: 0.0000, learning_rate: 0.00000000, epoch_time: 0.000min
+Epoch:[1/1](4100/4292), loss: 0.6925, dpo_loss: 0.6925, aux_loss: 0.0000, learning_rate: 0.00000000, epoch_time: 0.000min
+Epoch:[1/1](4200/4292), loss: 0.6936, dpo_loss: 0.6936, aux_loss: 0.0000, learning_rate: 0.00000000, epoch_time: 0.000min
+Epoch:[1/1](4291/4292), loss: 0.6914, dpo_loss: 0.6914, aux_loss: 0.0000, learning_rate: 0.00000000, epoch_time: 0.000min
+swanlab: Experiment MiniMind-DPO-Epoch-1-BatchSize-4-LR-4e-08 has completed
+swanlab: 🏠 View project at https://swanlab.cn/@qding666/MiniMind-DPO
+swanlab: 🚀 View run at 
+https://swanlab.cn/@qding666/MiniMind-DPO/runs/7cxyvzq82h7x16pzieufc

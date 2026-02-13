@@ -1,0 +1,41 @@
+--- STREAM START ---
+/root/miniconda3/envs/minimind/lib/python3.10/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+swanlab: Tracking run with swanlab version 0.6.8
+swanlab: Run data will be saved locally in 
+/root/autodl-tmp/minimind/swanlog/run-20260210_234348-0p7xsief4r9giaglyka0v
+swanlab: 👋 Hi qding666,welcome to swanlab!
+swanlab: Syncing run MiniMind-DPO-Epoch-3-BatchSize-32-LR-7.980611435443712e-06 
+to the cloud
+swanlab: 🏠 View project at https://swanlab.cn/@qding666/MiniMind-DPO
+swanlab: 🚀 View run at 
+https://swanlab.cn/@qding666/MiniMind-DPO/runs/0p7xsief4r9giaglyka0v
+Model Params: 25.83M
+Trainable Params: 25.830M
+策略模型总参数量：25.830 M
+Model Params: 25.83M
+Trainable Params: 25.830M
+参考模型总参数量：25.830 M
+Epoch:[1/3](100/537), loss: 0.6552, dpo_loss: 0.6552, aux_loss: 0.0000, learning_rate: 0.00000791, epoch_time: 3.000min
+Epoch:[1/3](200/537), loss: 0.5853, dpo_loss: 0.5853, aux_loss: 0.0000, learning_rate: 0.00000771, epoch_time: 2.000min
+Epoch:[1/3](300/537), loss: 0.6389, dpo_loss: 0.6389, aux_loss: 0.0000, learning_rate: 0.00000738, epoch_time: 1.000min
+Epoch:[1/3](400/537), loss: 0.6010, dpo_loss: 0.6010, aux_loss: 0.0000, learning_rate: 0.00000694, epoch_time: 1.000min
+Epoch:[1/3](500/537), loss: 0.6291, dpo_loss: 0.6291, aux_loss: 0.0000, learning_rate: 0.00000640, epoch_time: 0.000min
+Epoch:[1/3](536/537), loss: 0.5209, dpo_loss: 0.5209, aux_loss: 0.0000, learning_rate: 0.00000619, epoch_time: 0.000min
+Epoch:[2/3](100/537), loss: 0.5196, dpo_loss: 0.5196, aux_loss: 0.0000, learning_rate: 0.00000555, epoch_time: 3.000min
+Epoch:[2/3](200/537), loss: 0.5843, dpo_loss: 0.5843, aux_loss: 0.0000, learning_rate: 0.00000487, epoch_time: 2.000min
+Epoch:[2/3](300/537), loss: 0.5537, dpo_loss: 0.5537, aux_loss: 0.0000, learning_rate: 0.00000417, epoch_time: 1.000min
+Epoch:[2/3](400/537), loss: 0.5372, dpo_loss: 0.5372, aux_loss: 0.0000, learning_rate: 0.00000348, epoch_time: 1.000min
+Epoch:[2/3](500/537), loss: 0.4812, dpo_loss: 0.4812, aux_loss: 0.0000, learning_rate: 0.00000282, epoch_time: 0.000min
+Epoch:[2/3](536/537), loss: 0.4922, dpo_loss: 0.4922, aux_loss: 0.0000, learning_rate: 0.00000260, epoch_time: 0.000min
+Epoch:[3/3](100/537), loss: 0.4738, dpo_loss: 0.4738, aux_loss: 0.0000, learning_rate: 0.00000203, epoch_time: 3.000min
+Epoch:[3/3](200/537), loss: 0.3926, dpo_loss: 0.3926, aux_loss: 0.0000, learning_rate: 0.00000155, epoch_time: 2.000min
+Epoch:[3/3](300/537), loss: 0.5172, dpo_loss: 0.5172, aux_loss: 0.0000, learning_rate: 0.00000117, epoch_time: 1.000min
+Epoch:[3/3](400/537), loss: 0.5390, dpo_loss: 0.5390, aux_loss: 0.0000, learning_rate: 0.00000093, epoch_time: 1.000min
+Epoch:[3/3](500/537), loss: 0.5416, dpo_loss: 0.5416, aux_loss: 0.0000, learning_rate: 0.00000081, epoch_time: 0.000min
+Epoch:[3/3](536/537), loss: 0.4133, dpo_loss: 0.4133, aux_loss: 0.0000, learning_rate: 0.00000080, epoch_time: 0.000min
+swanlab: Experiment MiniMind-DPO-Epoch-3-BatchSize-32-LR-7.980611435443712e-06 
+has completed
+swanlab: 🏠 View project at https://swanlab.cn/@qding666/MiniMind-DPO
+swanlab: 🚀 View run at 
+https://swanlab.cn/@qding666/MiniMind-DPO/runs/0p7xsief4r9giaglyka0v

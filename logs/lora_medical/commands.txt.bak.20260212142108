@@ -1,0 +1,1 @@
+trainer/train_lora.py --save_dir /root/autodl-tmp/out --from_weight dpo --data_path /root/minimind/dataset/lora_medical.jsonl --lora_name lora_medical --epochs 10 --batch_size 16 --learning_rate 2e-4 --use_wandb

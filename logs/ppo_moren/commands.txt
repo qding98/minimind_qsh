@@ -1,0 +1,7 @@
+nohup python trainer/train_ppo.py \
+    --save_dir "/root/autodl-tmp/out" \
+    --save_weight "ppo_moren" \
+    --data_path "./dataset/rlaif-mini.jsonl" \
+    --use_wandb \
+    --wandb_project "MiniMind-PPO" \
+    > logs\ppo_moren\ppo_moren.log 2>&1 &

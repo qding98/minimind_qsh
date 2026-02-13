@@ -1,0 +1,1 @@
+trainer/train_dpo.py --save_dir /root/autodl-tmp/out --from_weight full_sft_final --save_weight dpo --data_path /root/minimind/dataset/dpo.jsonl --batch_size 4 --epochs 1 --learning_rate 4e-8 --use_wandb
